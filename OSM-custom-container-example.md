@@ -28,7 +28,7 @@ Not every Docker image directly works, since they might miss tools like `ifconfi
 FROM ubuntu:trusty
 RUN apt-get update
 RUN apt-get install -y apache2
-ENV SON_EMU_CMD "apachectl -D FOREGROUND"
+ENV VIM_EMU_CMD "apachectl -D FOREGROUND"
 CMD /bin/bash
 ```
 
