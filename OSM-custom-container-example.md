@@ -22,7 +22,7 @@ openstack server list
 ## Build a custom container
 ### Dockerfile
 
-Not every Docker image directly works, since they might miss tools like `ifconfig` etc. which are required by the emulator as describe [here](https://github.com/containernet/containernet/wiki/Container-Requirements-and-Compatibility) and [here](https://github.com/sonata-nfv/son-emu/wiki/Container-Requirements). So we use a default Ubuntu image as basis and start from there:
+Not every Docker image directly works, since they might miss tools like `ifconfig` etc. which are required by the emulator as described [here](https://github.com/containernet/containernet/wiki/Container-Requirements-and-Compatibility) and [here](https://github.com/sonata-nfv/son-emu/wiki/Container-Requirements). So we use a default Ubuntu image as basis and start from there:
 
 ```dockerfile
 FROM ubuntu:trusty
